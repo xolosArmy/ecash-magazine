@@ -4210,6 +4210,164 @@
         "readingMinutes"
       ],
       "editorialNote": "Nueva publicación 2026-11-12. La imagen es editorial de archivo y no afirma producto social v2 desplegado; se declara relación editorial con xolosArmy Network."
+    },
+    {
+      "id": "tonalli-wallet-genesis-firma-criptografica",
+      "url": "/cronica/tonalli-wallet-genesis-firma-criptografica.html",
+      "sourcePath": "cronica/tonalli-wallet-genesis-firma-criptografica.html",
+      "title": "Tonalli Wallet estrena la firma criptográfica de mensajes",
+      "genre": "Crónica",
+      "originalGenreLabel": "Crónica informativa",
+      "classificationStatus": "confirmed",
+      "section": "Infraestructura",
+      "topics": [
+        {
+          "label": "Infraestructura",
+          "slug": "infraestructura",
+          "provenance": "Crónica encargada el 2026-12-03; PR #103, registro de pruebas, capturas de producción y comprobante original TW-MSG-V1 revisados"
+        },
+        {
+          "label": "eCash",
+          "slug": "ecash",
+          "provenance": "Crónica encargada el 2026-12-03; PR #103, registro de pruebas, capturas de producción y comprobante original TW-MSG-V1 revisados"
+        },
+        {
+          "label": "Tonalli Wallet",
+          "slug": "tonalli-wallet",
+          "provenance": "Crónica encargada el 2026-12-03; PR #103, registro de pruebas, capturas de producción y comprobante original TW-MSG-V1 revisados"
+        },
+        {
+          "label": "xolosArmy Network",
+          "slug": "xolosarmy-network",
+          "provenance": "Crónica encargada el 2026-12-03; PR #103, registro de pruebas, capturas de producción y comprobante original TW-MSG-V1 revisados"
+        },
+        {
+          "label": "Verificabilidad",
+          "slug": "verificabilidad",
+          "provenance": "Crónica encargada el 2026-12-03; PR #103, registro de pruebas, capturas de producción y comprobante original TW-MSG-V1 revisados"
+        }
+      ],
+      "author": {
+        "name": "eCash Magazine México",
+        "type": "Organization"
+      },
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "summary": "El 3 de diciembre de 2026, xolosArmy Network incorporó a su wallet una herramienta de firma y verificación local. Una prueba en producción, un comprobante portable y un registro en eCash documentan el paso de la autocustodia de activos a la autenticación de mensajes.",
+      "image": {
+        "src": "/assets/media/xolo-codigo-1440.webp",
+        "alt": "Xoloitzcuintle frente a una interfaz de código, fotografía editorial de archivo que ilustra la soberanía criptográfica",
+        "width": 1440,
+        "height": 2146
+      },
+      "tags": [
+        "Infraestructura",
+        "eCash",
+        "Tonalli Wallet",
+        "xolosArmy Network",
+        "Verificabilidad"
+      ],
+      "readingMinutes": null,
+      "references": [
+        {
+          "url": "https://github.com/xolosArmy/RMZWallet/pull/103",
+          "label": "PR #103 — TW-SIGN-VERIFY-01",
+          "kind": "pull-request",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Crónica encargada el 2026-12-03; PR #103, registro de pruebas, capturas de producción y comprobante original TW-MSG-V1 revisados"
+        },
+        {
+          "url": "https://github.com/xolosArmy/RMZWallet/commit/76a8792210b3f85a9639fa883e4a938e71a3972a",
+          "label": "Commit de integración",
+          "kind": "commit",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Crónica encargada el 2026-12-03; PR #103, registro de pruebas, capturas de producción y comprobante original TW-MSG-V1 revisados"
+        },
+        {
+          "url": "https://github.com/xolosArmy/RMZWallet/pull/103#issuecomment-7385783764",
+          "label": "Segunda revisión de código de Codex",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Crónica encargada el 2026-12-03; PR #103, registro de pruebas, capturas de producción y comprobante original TW-MSG-V1 revisados"
+        },
+        {
+          "url": "https://github.com/xolosArmy/RMZWallet/pull/103#issuecomment-7387252974",
+          "label": "Evidencia C3 — suite local sobre HEAD exacto",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Crónica encargada el 2026-12-03; PR #103, registro de pruebas, capturas de producción y comprobante original TW-MSG-V1 revisados"
+        },
+        {
+          "url": "https://cartera.xolosarmy.xyz/sign-verify",
+          "label": "Tonalli Wallet — Firmar y verificar mensajes",
+          "kind": "reference",
+          "category": "primary",
+          "classificationStatus": "confirmed",
+          "provenance": "Crónica encargada el 2026-12-03; PR #103, registro de pruebas, capturas de producción y comprobante original TW-MSG-V1 revisados"
+        },
+        {
+          "url": null,
+          "label": "Tonalli Memo conmemorativo — TXID mostrado en la interfaz",
+          "kind": "transaction",
+          "category": "primary",
+          "classificationStatus": "confirmed",
+          "locator": "c7195acbc33ca78335882a809e151846fc3bafaf6b6150ebdf8285ee177d1063",
+          "provenance": "Captura aportada el 2026-12-03, 12:07 CDMX; feed verificado, confirmación de bloque no cotejada."
+        },
+        {
+          "url": null,
+          "label": "Comprobante original TW-MSG-V1 — 458 bytes",
+          "kind": "document",
+          "category": "primary",
+          "classificationStatus": "confirmed",
+          "locator": "SHA-256 f39529c3e4087078367bfc8d565dcbefd74d578374a7772090384412e02ad6c6",
+          "provenance": "Archivo original aportado; SHA-256, ECDSA y correspondencia CashAddr comprobados localmente."
+        }
+      ],
+      "related": [
+        "/reportajes/tonalli-memo-2-red-social-onchain-ecash.html",
+        "/reportajes/tonalli-memo-alias-xec-identidad-agentes-humanos.html",
+        "/reportajes/tonalli-memo-mainnet-capa-social-ecash.html"
+      ],
+      "language": "es-MX",
+      "evidenceLimitations": [
+        {
+          "text": "Las pruebas generales se reportaron desde ejecución local con dependencias reales; no consta CI remoto de pruebas del HEAD ni resultado separado de Codex Security Review.",
+          "provenance": "PR #103, comentario C3 y revisión de código."
+        },
+        {
+          "text": "El comprobante fue validado en producción y cotejado criptográficamente. No se acredita desconexión de internet en el navegador, confirmación de bloque, segundo Memo de anclaje del JSON ni mint del NFT.",
+          "provenance": "Capturas de producción y comprobante original."
+        },
+        {
+          "text": "Una firma válida no certifica identidad organizacional ni delegación, y no implica protección contra replay o criptografía poscuántica.",
+          "provenance": "Alcance del módulo TW-SIGN-VERIFY-01."
+        }
+      ],
+      "metadataProvenance": {
+        "title": "Título redactado para el encargo de crónica",
+        "url": "Nueva ruta editorial del 2026-12-03",
+        "genre": "Encargo expreso de crónica informativa",
+        "section": "Infraestructura de autenticación criptográfica",
+        "topics": "Crónica encargada el 2026-12-03; PR #103, registro de pruebas, capturas de producción y comprobante original TW-MSG-V1 revisados",
+        "author": "Firma editorial institucional; no atribución a persona",
+        "publishedAt": "Fecha de publicación autorizada, sin hora supuesta",
+        "updatedAt": "Primera publicación",
+        "summary": "Bajada redactada para la crónica",
+        "image": "Fotografía de archivo local preexistente; ilustrativa, no captura del producto",
+        "references": "Crónica encargada el 2026-12-03; PR #103, registro de pruebas, capturas de producción y comprobante original TW-MSG-V1 revisados",
+        "related": "Publicaciones existentes de la serie Tonalli Memo",
+        "language": "Español de México",
+        "readingMinutes": "No calculado"
+      },
+      "pendingMetadata": [
+        "readingMinutes"
+      ],
+      "editorialNote": "Crónica de lanzamiento; se declara relación editorial con xolosArmy Network y se distinguen pruebas observadas, reportadas y planes futuros."
     }
   ]
 }
