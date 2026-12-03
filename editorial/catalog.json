@@ -4373,7 +4373,7 @@
       "id": "soberania-criptografica-ecash-riesgo-cuantico",
       "url": "/editorial/soberania-criptografica-ecash-riesgo-cuantico.html",
       "sourcePath": "editorial/soberania-criptografica-ecash-riesgo-cuantico.html",
-      "title": "Soberanía criptográfica: nuestra posición ante el riesgo cuántico y el futuro de eCash",
+      "title": "Soberanía criptográfica en eCash: evidencia antes que pánico ante el horizonte cuántico",
       "genre": "Editorial",
       "originalGenreLabel": "Editorial",
       "classificationStatus": "confirmed",
@@ -4426,7 +4426,7 @@
       },
       "publishedAt": "2026-12-03",
       "updatedAt": "2026-12-03",
-      "summary": "xolosArmy Network defiende la autocustodia, la evidencia verificable y la estabilidad del consenso. Su estrategia apuesta por la agilidad criptográfica en la capa de aplicación y una infraestructura independiente, no por bifurcar eCash.",
+      "summary": "xolosArmy Network propone gestionar la exposición de llaves, preparar la continuidad criptográfica y preservar el consenso de eCash. Estimaciones cuánticas, límites técnicos y una propuesta de investigación sin autorización de implementación.",
       "image": null,
       "tags": [
         "eCash",
@@ -4471,6 +4471,70 @@
           "category": "technical",
           "classificationStatus": "confirmed",
           "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        },
+        {
+          "url": "https://journals.aps.org/prxquantum/abstract/10.1103/j3xf-bw18",
+          "label": "Google Quantum AI y colaboradores — PRX Quantum 7, 031001 (2026)",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas."
+        },
+        {
+          "url": "https://www.ionq.com/blog/the-first-full-stack-blueprint-for-breaking-256-bit-elliptic-curve-signatures",
+          "label": "IonQ — estimación de recursos, septiembre de 2026",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas."
+        },
+        {
+          "url": "https://csrc.nist.gov/pubs/fips/204/final",
+          "label": "NIST FIPS 204 — ML-DSA",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas."
+        },
+        {
+          "url": "https://csrc.nist.gov/pubs/fips/205/final",
+          "label": "NIST FIPS 205 — SLH-DSA",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas."
+        },
+        {
+          "url": "https://www.bitcoinabc.org/doc/dev/script_8h_source.html",
+          "label": "Bitcoin ABC 0.32.4 — límites de Script",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas."
+        },
+        {
+          "url": "https://github.com/xolosArmy/RMZWallet/commit/76a8792210b3f85a9639fa883e4a938e71a3972a",
+          "label": "Integración TW-SIGN-VERIFY-01",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas."
+        },
+        {
+          "url": "https://github.com/xolosArmy/bitcoin-abc",
+          "label": "Repositorio de investigación del futuro Tonalli Core",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas."
+        },
+        {
+          "url": "https://github.com/xolosArmy/ecash-magazine/blob/ab452a9375d9700a4a2a8c8fe1e4a1766655c4fe/content/editorial/soberania-criptografica-ecash-riesgo-cuantico.html",
+          "label": "Versión editorial inicial preservada",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas."
         }
       ],
       "related": [
@@ -4487,20 +4551,24 @@
         {
           "text": "El texto no acredita confirmación on-chain de un TXID en disputa ni resistencia poscuántica del esquema vigente.",
           "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        },
+        {
+          "text": "Las cifras cuánticas son estimaciones teóricas condicionadas, no ataques demostrados. XAR-PQC-01 es propuesta sin GO de implementación. La verificación sin red es una propiedad de diseño; la prueba en producción no acredita desconexión efectiva.",
+          "provenance": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas."
         }
       ],
       "metadataProvenance": {
-        "title": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada.",
+        "title": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas.",
         "url": "Nueva ruta editorial del 2026-12-03",
         "genre": "Encargo de posición institucional",
         "section": "Infraestructura criptográfica",
         "topics": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada.",
         "author": "Firma editorial institucional",
         "publishedAt": "Fecha del encargo, sin hora supuesta",
-        "updatedAt": "Primera publicación",
-        "summary": "Bajada editorial",
+        "updatedAt": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas.",
+        "summary": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas.",
         "image": "Sin imagen específica autorizada para esta pieza",
-        "references": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada.",
+        "references": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas.",
         "related": "Publicaciones existentes",
         "language": "Español de México",
         "readingMinutes": "No calculado"
@@ -4509,7 +4577,7 @@
         "image",
         "readingMinutes"
       ],
-      "editorialNote": "Posición institucional encargada; se distingue de la ratificación formal pendiente."
+      "editorialNote": "Actualización ampliada del 3 de diciembre de 2026: estimaciones cuánticas, exposición de llaves, límites de Script y propuesta XAR-PQC-01. Se conserva la URL, la autoría editorial y la versión anterior en GitHub (ab452a9375d9700a4a2a8c8fe1e4a1766655c4fe)."
     }
   ]
 }
