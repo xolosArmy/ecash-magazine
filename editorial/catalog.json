@@ -4368,6 +4368,148 @@
         "readingMinutes"
       ],
       "editorialNote": "Crónica de lanzamiento; se declara relación editorial con xolosArmy Network y se distinguen pruebas observadas, reportadas y planes futuros."
+    },
+    {
+      "id": "soberania-criptografica-ecash-riesgo-cuantico",
+      "url": "/editorial/soberania-criptografica-ecash-riesgo-cuantico.html",
+      "sourcePath": "editorial/soberania-criptografica-ecash-riesgo-cuantico.html",
+      "title": "Soberanía criptográfica: nuestra posición ante el riesgo cuántico y el futuro de eCash",
+      "genre": "Editorial",
+      "originalGenreLabel": "Editorial",
+      "classificationStatus": "confirmed",
+      "section": "Infraestructura",
+      "topics": [
+        {
+          "label": "eCash",
+          "slug": "ecash",
+          "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        },
+        {
+          "label": "xolosArmy Network",
+          "slug": "xolosarmy-network",
+          "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        },
+        {
+          "label": "Seguridad",
+          "slug": "seguridad",
+          "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        },
+        {
+          "label": "Consenso",
+          "slug": "consenso",
+          "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        },
+        {
+          "label": "Autocustodia",
+          "slug": "autocustodia",
+          "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        },
+        {
+          "label": "Tonalli Wallet",
+          "slug": "tonalli-wallet",
+          "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        },
+        {
+          "label": "Tonalli Core",
+          "slug": "tonalli-core",
+          "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        },
+        {
+          "label": "Verificabilidad",
+          "slug": "verificabilidad",
+          "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        }
+      ],
+      "author": {
+        "name": "eCash Magazine México",
+        "type": "Organization"
+      },
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "summary": "xolosArmy Network defiende la autocustodia, la evidencia verificable y la estabilidad del consenso. Su estrategia apuesta por la agilidad criptográfica en la capa de aplicación y una infraestructura independiente, no por bifurcar eCash.",
+      "image": null,
+      "tags": [
+        "eCash",
+        "xolosArmy Network",
+        "Seguridad",
+        "Consenso",
+        "Autocustodia",
+        "Tonalli Wallet",
+        "Tonalli Core",
+        "Verificabilidad"
+      ],
+      "readingMinutes": null,
+      "references": [
+        {
+          "url": "https://github.com/xolosArmy/RMZWallet/pull/103",
+          "label": "PR #103 — firma y verificación",
+          "kind": "pull-request",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        },
+        {
+          "url": "https://cartera.xolosarmy.xyz/sign-verify",
+          "label": "Tonalli Wallet — firma y verificación",
+          "kind": "reference",
+          "category": "primary",
+          "classificationStatus": "confirmed",
+          "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        },
+        {
+          "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+          "label": "NIST — investigación y estándares poscuánticos",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        },
+        {
+          "url": "https://docs.e.cash/",
+          "label": "Documentación de eCash",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        }
+      ],
+      "related": [
+        "/cronica/tonalli-wallet-genesis-firma-criptografica.html",
+        "/reportajes/tonalli-memo-2-red-social-onchain-ecash.html",
+        "/reportajes/avalanche-stakers-tonalli-core-roadmap-publico.html"
+      ],
+      "language": "es-MX",
+      "evidenceLimitations": [
+        {
+          "text": "Posición pública; el documento doctrinal formal no está congelado ni ratificado. No se afirma la activación de ORG-0, de un registro organizacional de llaves, de Tonalli Core o de Petlacalli.",
+          "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        },
+        {
+          "text": "El texto no acredita confirmación on-chain de un TXID en disputa ni resistencia poscuántica del esquema vigente.",
+          "provenance": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada."
+        }
+      ],
+      "metadataProvenance": {
+        "title": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada.",
+        "url": "Nueva ruta editorial del 2026-12-03",
+        "genre": "Encargo de posición institucional",
+        "section": "Infraestructura criptográfica",
+        "topics": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada.",
+        "author": "Firma editorial institucional",
+        "publishedAt": "Fecha del encargo, sin hora supuesta",
+        "updatedAt": "Primera publicación",
+        "summary": "Bajada editorial",
+        "image": "Sin imagen específica autorizada para esta pieza",
+        "references": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada.",
+        "related": "Publicaciones existentes",
+        "language": "Español de México",
+        "readingMinutes": "No calculado"
+      },
+      "pendingMetadata": [
+        "image",
+        "readingMinutes"
+      ],
+      "editorialNote": "Posición institucional encargada; se distingue de la ratificación formal pendiente."
     }
   ]
 }
