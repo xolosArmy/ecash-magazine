@@ -270,6 +270,12 @@
     "indexable": true
   },
   {
+    "route": "/cronica/tonalli-wallet-genesis-firma-criptografica.html",
+    "path": "cronica/tonalli-wallet-genesis-firma-criptografica.html",
+    "article": true,
+    "indexable": true
+  },
+  {
     "route": "/",
     "path": "index.html",
     "article": false,
