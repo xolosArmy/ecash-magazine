@@ -4425,8 +4425,8 @@
         "type": "Organization"
       },
       "publishedAt": "2026-12-03",
-      "updatedAt": "2026-12-03",
-      "summary": "xolosArmy Network propone gestionar la exposición de llaves, preparar la continuidad criptográfica y preservar el consenso de eCash. Estimaciones cuánticas, límites técnicos y una propuesta de investigación sin autorización de implementación.",
+      "updatedAt": "2026-12-04",
+      "summary": "Posición institucional de xolosArmy Network: exposición de llaves, continuidad criptográfica, límites de Script, evolución del protocolo eCash y siete compuertas de investigación XAR-PQC-01 sin GO de implementación.",
       "image": null,
       "tags": [
         "eCash",
@@ -4535,12 +4535,69 @@
           "category": "technical",
           "classificationStatus": "confirmed",
           "provenance": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas."
+        },
+        {
+          "url": "https://e.cash/blog/quantum-resistance",
+          "label": "eCash — Understanding Quantum Resistance on eCash (4 de diciembre de 2026)",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini."
+        },
+        {
+          "url": "https://e.cash/roadmap",
+          "label": "Roadmap oficial eCash — New Transaction Format, Advanced Opcodes y hardware wallet Sighash",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini."
+        },
+        {
+          "url": "https://bips.dev/360/",
+          "label": "BIP-360 — antecedente comparativo de Bitcoin",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini."
+        },
+        {
+          "url": "https://bitcoin-takeover.com/transcripts/s17-e19-amaury-sechet-on-forking-bitcoin-twice-quantum-fud-scars-from-the-block-size-wars/",
+          "label": "Bitcoin Takeover — entrevista con Amaury Séchet, S17 E19",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini."
+        },
+        {
+          "url": "https://github.com/xolosArmy/RMZWallet/blob/76a8792210b3f85a9639fa883e4a938e71a3972a/docs/tonalli-connect-sign-message.md",
+          "label": "Tonalli Connect — contrato documentado de firma de mensajes",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini."
+        },
+        {
+          "url": "https://github.com/xolosArmy/tonalli-core/blob/cfe4cb1575b22ed258565717c000ac535aa98c67/docs/agentic-contract-v1.md",
+          "label": "Agentic Contract V1 — contrato canónico",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini."
+        },
+        {
+          "url": "https://github.com/xolosArmy/RMZWallet/blob/76a8792210b3f85a9639fa883e4a938e71a3972a/src/integrations/tonalliMemo/tm1Draft02UnsignedTransaction.ts",
+          "label": "Serialización experimental TM1 — precedente puntual de TTAL",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini."
         }
       ],
       "related": [
         "/cronica/tonalli-wallet-genesis-firma-criptografica.html",
         "/reportajes/tonalli-memo-2-red-social-onchain-ecash.html",
-        "/reportajes/avalanche-stakers-tonalli-core-roadmap-publico.html"
+        "/reportajes/avalanche-stakers-tonalli-core-roadmap-publico.html",
+        "/reportajes/ecash-computacion-cuantica-peras-y-manzanas.html"
       ],
       "language": "es-MX",
       "evidenceLimitations": [
@@ -4555,6 +4612,10 @@
         {
           "text": "Las cifras cuánticas son estimaciones teóricas condicionadas, no ataques demostrados. XAR-PQC-01 es propuesta sin GO de implementación. La verificación sin red es una propiedad de diseño; la prueba en producción no acredita desconexión efectiva.",
           "provenance": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas."
+        },
+        {
+          "text": "TKEM, TTAL, TW-MSG-V2 y pruebas de gasto basadas en hash son propuestas de investigación; no se acredita implementación, interoperabilidad, despliegue ni seguridad de producción. New Transaction Format y Advanced Opcodes están en PLANNING; el formato definitivo no se anticipa.",
+          "provenance": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini."
         }
       ],
       "metadataProvenance": {
@@ -4565,10 +4626,10 @@
         "topics": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada.",
         "author": "Firma editorial institucional",
         "publishedAt": "Fecha del encargo, sin hora supuesta",
-        "updatedAt": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas.",
-        "summary": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas.",
+        "updatedAt": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini.",
+        "summary": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini.",
         "image": "Sin imagen específica autorizada para esta pieza",
-        "references": "Actualización ampliada autorizada el 2026-12-03; propuesta de Tlacuilo y precisiones de Tepoztli y Tlamatini; fuentes primarias enlazadas.",
+        "references": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini.",
         "related": "Publicaciones existentes",
         "language": "Español de México",
         "readingMinutes": "No calculado"
@@ -4577,7 +4638,7 @@
         "image",
         "readingMinutes"
       ],
-      "editorialNote": "Actualización ampliada del 3 de diciembre de 2026: estimaciones cuánticas, exposición de llaves, límites de Script y propuesta XAR-PQC-01. Se conserva la URL, la autoría editorial y la versión anterior en GitHub (ab452a9375d9700a4a2a8c8fe1e4a1766655c4fe)."
+      "editorialNote": "Actualización consolidada del 4 de diciembre de 2026: comunicado oficial eCash, Tonalli Connect, antecedentes de TTAL y TKEM, compuertas PQC-R0 a PQC-R6. Se conserva URL y firma editorial; versiones previas en GitHub."
     },
     {
       "id": "ecash-computacion-cuantica-peras-y-manzanas",
