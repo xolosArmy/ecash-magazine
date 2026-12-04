@@ -288,6 +288,12 @@
     "indexable": true
   },
   {
+    "route": "/reportajes/tonalli-memo-mcp-agentes-ia-ecash.html",
+    "path": "reportajes/tonalli-memo-mcp-agentes-ia-ecash.html",
+    "article": true,
+    "indexable": true
+  },
+  {
     "route": "/",
     "path": "index.html",
     "article": false,
@@ -800,6 +806,12 @@
   {
     "route": "/temas/tonalli-core/",
     "path": "temas/tonalli-core/index.html",
+    "article": false,
+    "indexable": true
+  },
+  {
+    "route": "/temas/tonalli-memo/",
+    "path": "temas/tonalli-memo/index.html",
     "article": false,
     "indexable": true
   },

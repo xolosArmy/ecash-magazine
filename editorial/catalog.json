@@ -4731,6 +4731,129 @@
         "readingMinutes"
       ],
       "editorialNote": "Reportaje divulgativo independiente del editorial institucional, encargado para Primera Plana."
+    },
+    {
+      "id": "tonalli-memo-mcp-agentes-ia-ecash",
+      "url": "/reportajes/tonalli-memo-mcp-agentes-ia-ecash.html",
+      "sourcePath": "reportajes/tonalli-memo-mcp-agentes-ia-ecash.html",
+      "title": "Un agente de IA ya lee las publicaciones de eCash: el hito MCP de Tonalli Memo",
+      "genre": "Reportaje",
+      "originalGenreLabel": "Reportaje",
+      "classificationStatus": "confirmed",
+      "section": "Infraestructura",
+      "topics": [
+        {
+          "label": "eCash",
+          "slug": "ecash",
+          "provenance": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo."
+        },
+        {
+          "label": "Inteligencia artificial",
+          "slug": "inteligencia-artificial",
+          "provenance": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo."
+        },
+        {
+          "label": "Tonalli Memo",
+          "slug": "tonalli-memo",
+          "provenance": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo."
+        },
+        {
+          "label": "Infraestructura",
+          "slug": "infraestructura",
+          "provenance": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo."
+        },
+        {
+          "label": "xolosArmy Network",
+          "slug": "xolosarmy-network",
+          "provenance": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo."
+        }
+      ],
+      "author": {
+        "name": "eCash Magazine México",
+        "type": "Organization"
+      },
+      "publishedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "summary": "El 4 de diciembre de 2026, un agente de Antigravity consultó tres herramientas de solo lectura de Tonalli Memo sobre eCash. Reconstruimos el despliegue en Contabo, sus pruebas de seguridad y los límites de la evidencia.",
+      "image": null,
+      "tags": [
+        "eCash",
+        "Inteligencia artificial",
+        "Tonalli Memo",
+        "Infraestructura",
+        "xolosArmy Network"
+      ],
+      "readingMinutes": null,
+      "references": [
+        {
+          "url": "https://github.com/xolosArmy/tonalli-memo/pull/46",
+          "label": "PR #46 — herramientas MCP de solo lectura",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo."
+        },
+        {
+          "url": "https://github.com/xolosArmy/tonalli-memo/pull/47",
+          "label": "PR #47 — transporte MCP HTTP y adaptador",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo."
+        },
+        {
+          "url": "https://github.com/xolosArmy/tonalli-memo/commit/5898d9dbe62c3559c0a979070ef3116b64b1a76a",
+          "label": "Commit instalado en Contabo",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo."
+        },
+        {
+          "url": "https://github.com/xolosArmy/tonalli-memo/blob/main/docs/mcp/TM-MCP-TOOLS.schema.json",
+          "label": "Esquema de herramientas MCP",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo."
+        }
+      ],
+      "related": [
+        "/reportajes/tonalli-memo-2-red-social-onchain-ecash.html",
+        "/cronica/tonalli-wallet-genesis-firma-criptografica.html"
+      ],
+      "language": "es-MX",
+      "evidenceLimitations": [
+        {
+          "text": "Las salidas de terminal y las capturas de sesión fueron aportadas por los operadores del proyecto; documentan las pruebas realizadas, pero no una auditoría de seguridad externa e independiente.",
+          "provenance": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo."
+        },
+        {
+          "text": "El agente consultó el índice público, no verificó criptográficamente las firmas; ChatGPT no estaba conectado directamente al MCP en la sesión documentada.",
+          "provenance": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo."
+        }
+      ],
+      "metadataProvenance": {
+        "title": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo.",
+        "url": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo.",
+        "genre": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo.",
+        "section": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo.",
+        "topics": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo.",
+        "author": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo.",
+        "publishedAt": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo.",
+        "updatedAt": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo.",
+        "summary": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo.",
+        "image": "No se seleccionó recurso visual adicional para este reportaje",
+        "references": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo.",
+        "related": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo.",
+        "language": "Encargo editorial del 4 de diciembre de 2026, respaldado por pruebas de terminal, capturas de Antigravity CLI y los PR #46/#47 de xolosArmy/tonalli-memo.",
+        "readingMinutes": "No calculado"
+      },
+      "pendingMetadata": [
+        "image",
+        "readingMinutes"
+      ],
+      "editorialNote": "Reportaje documental encargado para Primera Plana el 4 de diciembre de 2026. La evidencia operativa se distingue del funcionamiento demostrado mediante consultas."
     }
   ]
 }
