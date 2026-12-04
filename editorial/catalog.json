@@ -4578,6 +4578,159 @@
         "readingMinutes"
       ],
       "editorialNote": "Actualización ampliada del 3 de diciembre de 2026: estimaciones cuánticas, exposición de llaves, límites de Script y propuesta XAR-PQC-01. Se conserva la URL, la autoría editorial y la versión anterior en GitHub (ab452a9375d9700a4a2a8c8fe1e4a1766655c4fe)."
+    },
+    {
+      "id": "ecash-computacion-cuantica-peras-y-manzanas",
+      "url": "/reportajes/ecash-computacion-cuantica-peras-y-manzanas.html",
+      "sourcePath": "reportajes/ecash-computacion-cuantica-peras-y-manzanas.html",
+      "title": "¿Puede una computadora cuántica robar tus eCash? Explicado con peras y manzanas",
+      "genre": "Reportaje",
+      "originalGenreLabel": "Reportaje",
+      "classificationStatus": "confirmed",
+      "section": "Infraestructura",
+      "topics": [
+        {
+          "label": "eCash",
+          "slug": "ecash",
+          "provenance": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas."
+        },
+        {
+          "label": "Seguridad",
+          "slug": "seguridad",
+          "provenance": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas."
+        },
+        {
+          "label": "Autocustodia",
+          "slug": "autocustodia",
+          "provenance": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas."
+        },
+        {
+          "label": "Tonalli Wallet",
+          "slug": "tonalli-wallet",
+          "provenance": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas."
+        },
+        {
+          "label": "Verificabilidad",
+          "slug": "verificabilidad",
+          "provenance": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas."
+        },
+        {
+          "label": "xolosArmy Network",
+          "slug": "xolosarmy-network",
+          "provenance": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas."
+        }
+      ],
+      "author": {
+        "name": "eCash Magazine México",
+        "type": "Organization"
+      },
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "summary": "Una caja fuerte, una cortina y distintas llaves: así funciona la protección de eCash frente al horizonte cuántico, qué puedes hacer hoy y qué falta demostrar en el laboratorio.",
+      "image": null,
+      "tags": [
+        "eCash",
+        "Seguridad",
+        "Autocustodia",
+        "Tonalli Wallet",
+        "Verificabilidad",
+        "xolosArmy Network"
+      ],
+      "readingMinutes": null,
+      "references": [
+        {
+          "url": "https://doi.org/10.1103/j3xf-bw18",
+          "label": "Google Quantum AI y colaboradores — estimación cuántica",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas."
+        },
+        {
+          "url": "https://www.ionq.com/blog/the-first-full-stack-blueprint-for-breaking-256-bit-elliptic-curve-signatures",
+          "label": "IonQ — estimación de recursos",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas."
+        },
+        {
+          "url": "https://csrc.nist.gov/pubs/fips/204/final",
+          "label": "NIST FIPS 204",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas."
+        },
+        {
+          "url": "https://csrc.nist.gov/pubs/fips/205/final",
+          "label": "NIST FIPS 205",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas."
+        },
+        {
+          "url": "https://www.bitcoinabc.org/doc/dev/script_8h_source.html",
+          "label": "Bitcoin ABC — límites de Script",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas."
+        },
+        {
+          "url": "https://github.com/xolosArmy/RMZWallet/pull/103",
+          "label": "Tonalli Wallet — PR #103",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas."
+        },
+        {
+          "url": "https://bitcoin-takeover.com/transcripts/s17-e19-amaury-sechet-on-forking-bitcoin-twice-quantum-fud-scars-from-the-block-size-wars/",
+          "label": "Bitcoin Takeover — entrevista con Amaury Séchet",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas."
+        }
+      ],
+      "related": [
+        "/editorial/soberania-criptografica-ecash-riesgo-cuantico.html",
+        "/cronica/tonalli-wallet-genesis-firma-criptografica.html"
+      ],
+      "language": "es-MX",
+      "evidenceLimitations": [
+        {
+          "text": "Estimaciones cuánticas condicionadas, no ataques demostrados. La hipótesis de firmas basadas en hash aún requiere validación en eCash. XAR-PQC-01 y la bóveda son propuestas sin GO; ORG-0 permanece NO-GO.",
+          "provenance": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas."
+        },
+        {
+          "text": "La publicación oficial de eCash se comenta a partir de una captura compartida; no se certifica una demostración experimental.",
+          "provenance": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas."
+        }
+      ],
+      "metadataProvenance": {
+        "title": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas.",
+        "url": "Nueva ruta de reportaje",
+        "genre": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas.",
+        "section": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas.",
+        "topics": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas.",
+        "author": "Firma editorial institucional",
+        "publishedAt": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas.",
+        "updatedAt": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas.",
+        "summary": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas.",
+        "image": "Sin recurso visual específico autorizado para esta pieza",
+        "references": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas.",
+        "related": "Encargo editorial expreso del 3 de diciembre de 2026: explicación divulgativa de Tlacuilo y precisiones de Tlamatini y Tepoztli; fuentes enlazadas.",
+        "language": "Español de México",
+        "readingMinutes": "No calculado"
+      },
+      "pendingMetadata": [
+        "image",
+        "readingMinutes"
+      ],
+      "editorialNote": "Reportaje divulgativo independiente del editorial institucional, encargado para Primera Plana."
     }
   ]
 }
