@@ -4915,6 +4915,241 @@
         "readingMinutes"
       ],
       "editorialNote": "Reportaje documental encargado para Primera Plana el 4 de diciembre de 2026. La evidencia operativa se distingue del funcionamiento demostrado mediante consultas."
+    },
+    {
+      "id": "bitcoin-cash-ecash-dos-caminos-soberania-poscuantica",
+      "url": "/reportajes/bitcoin-cash-ecash-dos-caminos-soberania-poscuantica.html",
+      "sourcePath": "reportajes/bitcoin-cash-ecash-dos-caminos-soberania-poscuantica.html",
+      "title": "Bitcoin Cash y eCash: dos caminos hacia la soberanía poscuántica",
+      "genre": "Reportaje",
+      "originalGenreLabel": "Reportaje",
+      "classificationStatus": "confirmed",
+      "section": "Infraestructura",
+      "topics": [
+        {
+          "label": "eCash",
+          "slug": "ecash",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "label": "Bitcoin Cash",
+          "slug": "bitcoin-cash",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "label": "Seguridad",
+          "slug": "seguridad",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "label": "Consenso",
+          "slug": "consenso",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "label": "Autocustodia",
+          "slug": "autocustodia",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "label": "Tonalli Core",
+          "slug": "tonalli-core",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "label": "Tonalli Wallet",
+          "slug": "tonalli-wallet",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "label": "xolosArmy Network",
+          "slug": "xolosarmy-network",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        }
+      ],
+      "author": {
+        "name": "eCash Magazine México",
+        "type": "Organization"
+      },
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "summary": "Análisis de los experimentos SPHINCS+ y las dos iteraciones híbridas en Bitcoin Cash, las diferencias de Script frente a Bitcoin ABC y los desafíos de extremo a extremo de una eventual subnet poscuántica en eCash.",
+      "image": null,
+      "tags": [
+        "eCash",
+        "Bitcoin Cash",
+        "Seguridad",
+        "Consenso",
+        "Autocustodia",
+        "Tonalli Core",
+        "Tonalli Wallet",
+        "xolosArmy Network"
+      ],
+      "readingMinutes": null,
+      "references": [
+        {
+          "url": "https://bitcoincashresearch.org/t/postquantum-vault-based-on-sphincs-possible-right-now/2735",
+          "label": "Bitcoin Cash Research — discusión original",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "url": "https://explorer.pat.mn/tx/a6991db9220eeb1c5aabd037c607d2e7973efe67a995298bd1d0b3783f023ce5",
+          "label": "SPHINCS+ — transacción original",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "url": "https://explorer.pat.mn/tx/6b3b0b0316c2015474f9380fec2e788b3c0ef9019a60940fa733f0ab96d8f776",
+          "label": "Hybrid V1",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "url": "https://bchexplorer.cash/tx/1962fdf881ebfa51c19576f2b6d2bf6342c1fd28828d5941304babb60d57ce93",
+          "label": "Hybrid V2",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "url": "https://upgradespecs.bitcoincashnode.org/2023-05-15-upgrade/",
+          "label": "BCH — actualización 2023",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "url": "https://upgradespecs.bitcoincashnode.org/2025-05-15-upgrade/",
+          "label": "BCH — actualización 2025",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "url": "https://upgradespecs.bitcoincashnode.org/2026-05-15-upgrade/",
+          "label": "BCH — actualización 2026",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "url": "https://www.bitcoinabc.org/doc/dev/script_8h_source.html",
+          "label": "Bitcoin ABC — límites documentados",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "url": "https://e.cash/roadmap",
+          "label": "Roadmap eCash",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "url": "https://e.cash/blog/quantum-resistance",
+          "label": "eCash — resistencia cuántica",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "url": "https://csrc.nist.gov/pubs/fips/204/final",
+          "label": "NIST FIPS 204",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "url": "https://csrc.nist.gov/pubs/fips/205/final",
+          "label": "NIST FIPS 205",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "url": "https://github.com/xolosArmy/tonalli-shield",
+          "label": "Tonalli Shield",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "url": "https://github.com/xolosArmy/bitcoin-abc",
+          "label": "Repositorio de estudio Bitcoin ABC",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "url": "https://github.com/xolosArmy/tonalli-core/tree/cfe4cb1575b22ed258565717c000ac535aa98c67",
+          "label": "Biblioteca tonalli-core",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        }
+      ],
+      "related": [
+        "/editorial/soberania-criptografica-ecash-riesgo-cuantico.html",
+        "/opinion/finalidad-puente-drivechains-subnets-tonalli-shield.html",
+        "/reportajes/avalanche-stakers-tonalli-core-roadmap-publico.html",
+        "/reportajes/ecash-computacion-cuantica-peras-y-manzanas.html"
+      ],
+      "language": "es-MX",
+      "evidenceLimitations": [
+        {
+          "text": "Experimentos atribuidos a sus autores; no se ha reproducido independientemente su ejecución ni auditado conformidad FIPS 205 o seguridad. Hybrid V2 es una corrección reportada.",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "text": "PQC-R7 es una hipótesis de investigación sin GO; no se anticipan especificaciones ni garantías de subnets. ORG-0 NO-GO. No se afirma cifra dinámica de desfase del fork.",
+          "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "text": "La revisión documental independiente no reprodujo contratos ni políticas de mempool; Hybrid V2 muestra tamaño aproximado y su corrección es reportada. CHIP-2026-06 no está activado. PQC-R7 es propuesta nueva respecto al editorial R0–R6; Petlacalli sigue conceptual.",
+          "provenance": "Dictamen Tepoztli del 5–6 de diciembre de 2026 sobre 027bf6f; correcciones editoriales autorizadas."
+        }
+      ],
+      "metadataProvenance": {
+        "title": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli.",
+        "url": "Nueva ruta de reportaje",
+        "genre": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli.",
+        "section": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli.",
+        "topics": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli.",
+        "author": "Firma editorial institucional",
+        "publishedAt": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli.",
+        "updatedAt": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli.",
+        "summary": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli.",
+        "image": "Sin imagen específica autorizada",
+        "references": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli.",
+        "related": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli.",
+        "language": "Español de México",
+        "readingMinutes": "No calculado"
+      },
+      "pendingMetadata": [
+        "image",
+        "readingMinutes"
+      ],
+      "editorialNote": "Candidato editorial corregido tras dictamen independiente de Tepoztli PASS CON OBSERVACIONES (5–6 dic. 2026); ocho hallazgos incorporados. Mantiene Primera Plana vigente. Generación oficial y QA antes de merge."
     }
   ]
 }
