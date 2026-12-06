@@ -4425,8 +4425,8 @@
         "type": "Organization"
       },
       "publishedAt": "2026-12-03",
-      "updatedAt": "2026-12-04",
-      "summary": "Posición institucional de xolosArmy Network: exposición de llaves, continuidad criptográfica, límites de Script, evolución del protocolo eCash y siete compuertas de investigación XAR-PQC-01 sin GO de implementación.",
+      "updatedAt": "2026-12-05",
+      "summary": "Posición institucional de xolosArmy Network: exposición de llaves, continuidad criptográfica, límites de Script, evolución de eCash y ocho compuertas XAR-PQC-01, incluida la hipótesis de subnets coordinadas vía Avalanche, sin GO.",
       "image": null,
       "tags": [
         "eCash",
@@ -4591,13 +4591,62 @@
           "category": "technical",
           "classificationStatus": "confirmed",
           "provenance": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini."
+        },
+        {
+          "url": "https://e.cash/blog/ecash-ama-2021-09-27-en",
+          "label": "eCash AMA 2021 — reverse peg",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización autorizada el 5 de diciembre de 2026: PQC-R7, revisión arquitectónica de los PR #37 y #38; sin GO."
+        },
+        {
+          "url": "https://e.cash/blog/avalanche",
+          "label": "eCash — visión de subnets",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización autorizada el 5 de diciembre de 2026: PQC-R7, revisión arquitectónica de los PR #37 y #38; sin GO."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/proof.cpp#L145",
+          "label": "Bitcoin ABC — Schnorr en proofs",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización autorizada el 5 de diciembre de 2026: PQC-R7, revisión arquitectónica de los PR #37 y #38; sin GO."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/delegation.cpp#L83",
+          "label": "Bitcoin ABC — Schnorr en delegaciones",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización autorizada el 5 de diciembre de 2026: PQC-R7, revisión arquitectónica de los PR #37 y #38; sin GO."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/processor.cpp#L745",
+          "label": "Bitcoin ABC — Schnorr en mensajes",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización autorizada el 5 de diciembre de 2026: PQC-R7, revisión arquitectónica de los PR #37 y #38; sin GO."
+        },
+        {
+          "url": "https://github.com/xolosArmy/ecash-magazine/pull/38",
+          "label": "PR #38 — corrección arquitectónica",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Actualización autorizada el 5 de diciembre de 2026: PQC-R7, revisión arquitectónica de los PR #37 y #38; sin GO."
         }
       ],
       "related": [
         "/cronica/tonalli-wallet-genesis-firma-criptografica.html",
         "/reportajes/tonalli-memo-2-red-social-onchain-ecash.html",
         "/reportajes/avalanche-stakers-tonalli-core-roadmap-publico.html",
-        "/reportajes/ecash-computacion-cuantica-peras-y-manzanas.html"
+        "/reportajes/ecash-computacion-cuantica-peras-y-manzanas.html",
+        "/reportajes/bitcoin-cash-ecash-dos-caminos-soberania-poscuantica.html"
       ],
       "language": "es-MX",
       "evidenceLimitations": [
@@ -4616,6 +4665,10 @@
         {
           "text": "TKEM, TTAL, TW-MSG-V2 y pruebas de gasto basadas en hash son propuestas de investigación; no se acredita implementación, interoperabilidad, despliegue ni seguridad de producción. New Transaction Format y Advanced Opcodes están en PLANNING; el formato definitivo no se anticipa.",
           "provenance": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini."
+        },
+        {
+          "text": "PQC-R7 es investigación conceptual; coordinación nativa mediante Avalanche y ausencia de custodios externos son objetivos, no garantías demostradas. EVM/ZK Subnet en PLANNING, conservación monetaria por demostrar. Tonalli Shield antecedente metodológico; sin modificación de roadmap operativo ni ratificación doctrinal; ORG-0 NO-GO.",
+          "provenance": "Actualización autorizada el 5 de diciembre de 2026: PQC-R7, revisión arquitectónica de los PR #37 y #38; sin GO."
         }
       ],
       "metadataProvenance": {
@@ -4626,11 +4679,11 @@
         "topics": "Encargo expreso de posición pública de xolosArmy Network del 2026-12-03; propuesta doctrinal XAR-DOCTRINE-CRYPTO-01 rc1 y crónica Génesis publicada.",
         "author": "Firma editorial institucional",
         "publishedAt": "Fecha del encargo, sin hora supuesta",
-        "updatedAt": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini.",
-        "summary": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini.",
+        "updatedAt": "Actualización autorizada el 5 de diciembre de 2026: PQC-R7, revisión arquitectónica de los PR #37 y #38; sin GO.",
+        "summary": "Actualización autorizada el 5 de diciembre de 2026: PQC-R7, revisión arquitectónica de los PR #37 y #38; sin GO.",
         "image": "Sin imagen específica autorizada para esta pieza",
-        "references": "Actualización consolidada autorizada el 4 de diciembre de 2026; comunicado oficial eCash, cotejo documental de repositorios y propuesta Tlacuilo/Tlamatini.",
-        "related": "Publicaciones existentes",
+        "references": "Actualización autorizada el 5 de diciembre de 2026: PQC-R7, revisión arquitectónica de los PR #37 y #38; sin GO.",
+        "related": "Actualización autorizada el 5 de diciembre de 2026: PQC-R7, revisión arquitectónica de los PR #37 y #38; sin GO.",
         "language": "Español de México",
         "readingMinutes": "No calculado"
       },
@@ -4638,7 +4691,7 @@
         "image",
         "readingMinutes"
       ],
-      "editorialNote": "Actualización consolidada del 4 de diciembre de 2026: comunicado oficial eCash, Tonalli Connect, antecedentes de TTAL y TKEM, compuertas PQC-R0 a PQC-R6. Se conserva URL y firma editorial; versiones previas en GitHub."
+      "editorialNote": "Actualización consolidada del 4 de diciembre de 2026: comunicado oficial eCash, Tonalli Connect, antecedentes de TTAL y TKEM, compuertas PQC-R0 a PQC-R6. Se conserva URL y firma editorial; versiones previas en GitHub. Actualización del 5 de diciembre: incorpora PQC-R7 como octava propuesta conceptual y referencias del PR #38; mantiene URL, autoría y Primera Plana."
     },
     {
       "id": "ecash-computacion-cuantica-peras-y-manzanas",
