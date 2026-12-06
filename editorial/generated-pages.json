@@ -300,6 +300,12 @@
     "indexable": true
   },
   {
+    "route": "/opinion/tonalli-validator-network-soberania-llaves-infraestructura-ecash.html",
+    "path": "opinion/tonalli-validator-network-soberania-llaves-infraestructura-ecash.html",
+    "article": true,
+    "indexable": true
+  },
+  {
     "route": "/",
     "path": "index.html",
     "article": false,
