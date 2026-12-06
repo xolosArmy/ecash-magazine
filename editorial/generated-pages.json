@@ -294,6 +294,12 @@
     "indexable": true
   },
   {
+    "route": "/reportajes/bitcoin-cash-ecash-dos-caminos-soberania-poscuantica.html",
+    "path": "reportajes/bitcoin-cash-ecash-dos-caminos-soberania-poscuantica.html",
+    "article": true,
+    "indexable": true
+  },
+  {
     "route": "/",
     "path": "index.html",
     "article": false,
