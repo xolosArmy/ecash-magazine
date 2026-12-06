@@ -5352,30 +5352,6 @@
           "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
         },
         {
-          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/proof.cpp#L145",
-          "label": "Bitcoin ABC — proofs",
-          "kind": "reference",
-          "category": "technical",
-          "classificationStatus": "confirmed",
-          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
-        },
-        {
-          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/delegation.cpp#L83",
-          "label": "Bitcoin ABC — delegaciones",
-          "kind": "reference",
-          "category": "technical",
-          "classificationStatus": "confirmed",
-          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
-        },
-        {
-          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/processor.cpp#L745",
-          "label": "Bitcoin ABC — firma de sesión",
-          "kind": "reference",
-          "category": "technical",
-          "classificationStatus": "confirmed",
-          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
-        },
-        {
           "url": "https://github.com/xolosArmy/tonalli-core/tree/cfe4cb1575b22ed258565717c000ac535aa98c67",
           "label": "Biblioteca Tonalli Core",
           "kind": "reference",
@@ -5406,6 +5382,78 @@
           "category": "technical",
           "classificationStatus": "confirmed",
           "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/proof.cpp#L49-L52",
+          "label": "SignedStake::verify",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Dictamen Tepoztli PASS CON OBSERVACIONES del 5 dic 2026 sobre c083b499; cotejo directo de archivos y líneas fijados por Tlamatini, correcciones H-01 a H-05, H-06 preservada."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/proof.cpp#L79-L106",
+          "label": "Proof ID, payout y score",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Dictamen Tepoztli PASS CON OBSERVACIONES del 5 dic 2026 sobre c083b499; cotejo directo de archivos y líneas fijados por Tlamatini, correcciones H-01 a H-05, H-06 preservada."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/proof.cpp#L140-L148",
+          "label": "Firma maestra",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Dictamen Tepoztli PASS CON OBSERVACIONES del 5 dic 2026 sobre c083b499; cotejo directo de archivos y líneas fijados por Tlamatini, correcciones H-01 a H-05, H-06 preservada."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/proof.cpp#L190-L212",
+          "label": "Expiración y UTXO",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Dictamen Tepoztli PASS CON OBSERVACIONES del 5 dic 2026 sobre c083b499; cotejo directo de archivos y líneas fijados por Tlamatini, correcciones H-01 a H-05, H-06 preservada."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/delegation.cpp#L73-L96",
+          "label": "Delegation::verify",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Dictamen Tepoztli PASS CON OBSERVACIONES del 5 dic 2026 sobre c083b499; cotejo directo de archivos y líneas fijados por Tlamatini, correcciones H-01 a H-05, H-06 preservada."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/processor.cpp#L278-L319",
+          "label": "Delegación a sesión",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Dictamen Tepoztli PASS CON OBSERVACIONES del 5 dic 2026 sobre c083b499; cotejo directo de archivos y líneas fijados por Tlamatini, correcciones H-01 a H-05, H-06 preservada."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/processor.cpp#L721-L752",
+          "label": "Firma AVAHELLO",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Dictamen Tepoztli PASS CON OBSERVACIONES del 5 dic 2026 sobre c083b499; cotejo directo de archivos y líneas fijados por Tlamatini, correcciones H-01 a H-05, H-06 preservada."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/processor.cpp#L535-L566",
+          "label": "Respuestas TCP",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Dictamen Tepoztli PASS CON OBSERVACIONES del 5 dic 2026 sobre c083b499; cotejo directo de archivos y líneas fijados por Tlamatini, correcciones H-01 a H-05, H-06 preservada."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/avalanche.h#L17-L53",
+          "label": "Parámetros predeterminados y cooldowns",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Dictamen Tepoztli PASS CON OBSERVACIONES del 5 dic 2026 sobre c083b499; cotejo directo de archivos y líneas fijados por Tlamatini, correcciones H-01 a H-05, H-06 preservada."
         }
       ],
       "related": [
@@ -5419,6 +5467,10 @@
         {
           "text": "PQC-R7.1 y TVN-01 a TVN-04 son propuestas conceptuales sin GO. No se captan fondos, adquiere stake, promete rendimiento ni despliegan nodos. ORG-0 NO-GO. Las futuras reglas de subnets no se anticipan; los estados internos son declarados por los autores.",
           "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "text": "Parámetros de quórum son valores predeterminados de L1, no requisitos de subnets. Proofs no equivalen a operadores independientes. Separación de llaves es procedimental; no se garantiza revocación inmediata. TVN-02 prioridad analítica, no GO.",
+          "provenance": "Dictamen Tepoztli PASS CON OBSERVACIONES del 5 dic 2026 sobre c083b499; cotejo directo de archivos y líneas fijados por Tlamatini, correcciones H-01 a H-05, H-06 preservada."
         }
       ],
       "metadataProvenance": {
@@ -5432,7 +5484,7 @@
         "updatedAt": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
         "summary": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
         "image": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
-        "references": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
+        "references": "Dictamen Tepoztli PASS CON OBSERVACIONES del 5 dic 2026 sobre c083b499; cotejo directo de archivos y líneas fijados por Tlamatini, correcciones H-01 a H-05, H-06 preservada.",
         "related": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
         "language": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
         "readingMinutes": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
@@ -5441,7 +5493,7 @@
         "image",
         "readingMinutes"
       ],
-      "editorialNote": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli. Sin cambio de Primera Plana."
+      "editorialNote": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli. Sin cambio de Primera Plana. Dictamen Tepoztli PASS CON OBSERVACIONES del 5 dic 2026 sobre c083b499; cotejo directo de archivos y líneas fijados por Tlamatini, correcciones H-01 a H-05, H-06 preservada."
     }
   ]
 }
