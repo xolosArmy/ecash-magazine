@@ -5123,6 +5123,10 @@
         {
           "text": "PQC-R7 es una hipótesis de investigación sin GO; no se anticipan especificaciones ni garantías de subnets. ORG-0 NO-GO. No se afirma cifra dinámica de desfase del fork.",
           "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "text": "La revisión documental independiente no reprodujo contratos ni políticas de mempool; Hybrid V2 muestra tamaño aproximado y su corrección es reportada. CHIP-2026-06 no está activado. PQC-R7 es propuesta nueva respecto al editorial R0–R6; Petlacalli sigue conceptual.",
+          "provenance": "Dictamen Tepoztli del 5–6 de diciembre de 2026 sobre 027bf6f; correcciones editoriales autorizadas."
         }
       ],
       "metadataProvenance": {
@@ -5145,7 +5149,7 @@
         "image",
         "readingMinutes"
       ],
-      "editorialNote": "Candidato editorial para revisión independiente previa a merge. Mantiene la Primera Plana vigente."
+      "editorialNote": "Candidato editorial corregido tras dictamen independiente de Tepoztli PASS CON OBSERVACIONES (5–6 dic. 2026); ocho hallazgos incorporados. Mantiene Primera Plana vigente. Generación oficial y QA antes de merge."
     }
   ]
 }
