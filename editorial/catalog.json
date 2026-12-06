@@ -5247,6 +5247,201 @@
         "readingMinutes"
       ],
       "editorialNote": "Corrección arquitectónica del 5 de diciembre de 2026 posterior al PR #37, propuesta por Fernando y consolidada por Tlacuilo y Tlamatini; revisión independiente pendiente. Preserva la Primera Plana y la URL canónica."
+    },
+    {
+      "id": "tonalli-validator-network-soberania-llaves-infraestructura-ecash",
+      "url": "/opinion/tonalli-validator-network-soberania-llaves-infraestructura-ecash.html",
+      "sourcePath": "opinion/tonalli-validator-network-soberania-llaves-infraestructura-ecash.html",
+      "title": "Tonalli Validator Network: de la soberanía de las llaves a la soberanía de la infraestructura",
+      "genre": "Opinión",
+      "originalGenreLabel": "Opinión",
+      "classificationStatus": "confirmed",
+      "section": "xolosArmy Network",
+      "topics": [
+        {
+          "label": "xolosArmy Network",
+          "slug": "xolosarmy-network",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "label": "eCash",
+          "slug": "ecash",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "label": "XEC",
+          "slug": "xec",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "label": "Avalanche",
+          "slug": "avalanche",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "label": "Staking",
+          "slug": "staking",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "label": "Tonalli Core",
+          "slug": "tonalli-core",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "label": "Descentralización",
+          "slug": "descentralizacion",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "label": "Seguridad",
+          "slug": "seguridad",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        }
+      ],
+      "author": {
+        "name": "Fernando Ramírez",
+        "type": "Person"
+      },
+      "publishedAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "summary": "Propuesta conceptual PQC-R7.1: de la autocustodia de llaves a una comunidad abierta de operadores soberanos capaces de validar primero eCash L1 y eventualmente futuras subnets conforme a especificaciones oficiales.",
+      "image": null,
+      "tags": [
+        "xolosArmy Network",
+        "eCash",
+        "XEC",
+        "Avalanche",
+        "Staking",
+        "Tonalli Core",
+        "Descentralización",
+        "Seguridad"
+      ],
+      "readingMinutes": null,
+      "references": [
+        {
+          "url": "https://e.cash/staking",
+          "label": "eCash — staking y requisitos de participación",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "url": "https://e.cash/blog/avalanche",
+          "label": "eCash — Avalanche y subnets",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "url": "https://e.cash/blog/ecash-ama-2021-09-27-en",
+          "label": "AMA 2021 — reverse peg",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "url": "https://e.cash/roadmap",
+          "label": "Roadmap oficial eCash",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/proof.cpp#L145",
+          "label": "Bitcoin ABC — proofs",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/delegation.cpp#L83",
+          "label": "Bitcoin ABC — delegaciones",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/processor.cpp#L745",
+          "label": "Bitcoin ABC — firma de sesión",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "url": "https://github.com/xolosArmy/tonalli-core/tree/cfe4cb1575b22ed258565717c000ac535aa98c67",
+          "label": "Biblioteca Tonalli Core",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "url": "https://github.com/xolosArmy/RMZWallet",
+          "label": "Tonalli Wallet",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "url": "https://github.com/xolosArmy/bitcoin-abc",
+          "label": "Futuro nodo Tonalli Core",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        },
+        {
+          "url": "https://github.com/xolosArmy/tonalli-shield",
+          "label": "Tonalli Shield",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        }
+      ],
+      "related": [
+        "/opinion/primero-xolo-despues-protocolo-xolosarmy-ecash.html",
+        "/reportajes/avalanche-stakers-tonalli-core-roadmap-publico.html",
+        "/editorial/soberania-criptografica-ecash-riesgo-cuantico.html",
+        "/reportajes/bitcoin-cash-ecash-dos-caminos-soberania-poscuantica.html"
+      ],
+      "language": "es-MX",
+      "evidenceLimitations": [
+        {
+          "text": "PQC-R7.1 y TVN-01 a TVN-04 son propuestas conceptuales sin GO. No se captan fondos, adquiere stake, promete rendimiento ni despliegan nodos. ORG-0 NO-GO. Las futuras reglas de subnets no se anticipan; los estados internos son declarados por los autores.",
+          "provenance": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+        }
+      ],
+      "metadataProvenance": {
+        "title": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
+        "url": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
+        "genre": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
+        "section": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
+        "topics": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
+        "author": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
+        "publishedAt": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
+        "updatedAt": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
+        "summary": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
+        "image": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
+        "references": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
+        "related": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
+        "language": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli.",
+        "readingMinutes": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli."
+      },
+      "pendingMetadata": [
+        "image",
+        "readingMinutes"
+      ],
+      "editorialNote": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli. Sin cambio de Primera Plana."
     }
   ]
 }
