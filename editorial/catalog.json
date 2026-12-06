@@ -4973,7 +4973,7 @@
       },
       "publishedAt": "2026-12-05",
       "updatedAt": "2026-12-05",
-      "summary": "Análisis de los experimentos SPHINCS+ y las dos iteraciones híbridas en Bitcoin Cash, las diferencias de Script frente a Bitcoin ABC y los desafíos de extremo a extremo de una eventual subnet poscuántica en eCash.",
+      "summary": "Análisis de los experimentos SPHINCS+, Hybrid V1 y Hybrid V2 en Bitcoin Cash, las diferencias de VM frente a Bitcoin ABC y la hipótesis PQC-R7 de subnets coordinadas vía Avalanche en eCash.",
       "image": null,
       "tags": [
         "eCash",
@@ -5106,6 +5106,46 @@
           "category": "technical",
           "classificationStatus": "confirmed",
           "provenance": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli."
+        },
+        {
+          "url": "https://e.cash/blog/ecash-ama-2021-09-27-en",
+          "label": "eCash AMA 2021-09-27 — reverse peg",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Corrección arquitectónica del 5 de diciembre de 2026 posterior al PR #37, propuesta por Fernando y consolidada por Tlacuilo y Tlamatini; revisión independiente pendiente."
+        },
+        {
+          "url": "https://e.cash/blog/avalanche",
+          "label": "eCash — Avalanche y subnets",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Corrección arquitectónica del 5 de diciembre de 2026 posterior al PR #37, propuesta por Fernando y consolidada por Tlacuilo y Tlamatini; revisión independiente pendiente."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/proof.cpp#L145",
+          "label": "Bitcoin ABC — verificación Schnorr de proofs",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Corrección arquitectónica del 5 de diciembre de 2026 posterior al PR #37, propuesta por Fernando y consolidada por Tlacuilo y Tlamatini; revisión independiente pendiente."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/delegation.cpp#L83",
+          "label": "Bitcoin ABC — verificación Schnorr de delegaciones",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Corrección arquitectónica del 5 de diciembre de 2026 posterior al PR #37, propuesta por Fernando y consolidada por Tlacuilo y Tlamatini; revisión independiente pendiente."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/fefb23358b6a8cf941138018a5e106cb3a3ddb5a/src/avalanche/processor.cpp#L744",
+          "label": "Bitcoin ABC — firma Schnorr de mensajes",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Corrección arquitectónica del 5 de diciembre de 2026 posterior al PR #37, propuesta por Fernando y consolidada por Tlacuilo y Tlamatini; revisión independiente pendiente."
         }
       ],
       "related": [
@@ -5127,6 +5167,10 @@
         {
           "text": "La revisión documental independiente no reprodujo contratos ni políticas de mempool; Hybrid V2 muestra tamaño aproximado y su corrección es reportada. CHIP-2026-06 no está activado. PQC-R7 es propuesta nueva respecto al editorial R0–R6; Petlacalli sigue conceptual.",
           "provenance": "Dictamen Tepoztli del 5–6 de diciembre de 2026 sobre 027bf6f; correcciones editoriales autorizadas."
+        },
+        {
+          "text": "Coordinación nativa vía Avalanche y ausencia de custodios externos son objetivos arquitectónicos, no garantías demostradas ni especificación cerrada. Las primitivas actuales de Bitcoin ABC no predeterminan las futuras subnets. Tonalli Shield es antecedente metodológico; conservación monetaria por demostrar. PQC-R7 CONCEPTUAL / RESEARCH, ORG-0 NO-GO.",
+          "provenance": "Corrección arquitectónica del 5 de diciembre de 2026 posterior al PR #37, propuesta por Fernando y consolidada por Tlacuilo y Tlamatini; revisión independiente pendiente."
         }
       ],
       "metadataProvenance": {
@@ -5137,10 +5181,10 @@
         "topics": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli.",
         "author": "Firma editorial institucional",
         "publishedAt": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli.",
-        "updatedAt": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli.",
-        "summary": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli.",
+        "updatedAt": "Corrección arquitectónica del 5 de diciembre de 2026 posterior al PR #37, propuesta por Fernando y consolidada por Tlacuilo y Tlamatini; revisión independiente pendiente.",
+        "summary": "Corrección arquitectónica del 5 de diciembre de 2026 posterior al PR #37, propuesta por Fernando y consolidada por Tlacuilo y Tlamatini; revisión independiente pendiente.",
         "image": "Sin imagen específica autorizada",
-        "references": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli.",
+        "references": "Corrección arquitectónica del 5 de diciembre de 2026 posterior al PR #37, propuesta por Fernando y consolidada por Tlacuilo y Tlamatini; revisión independiente pendiente.",
         "related": "Reportaje encargado el 5 de diciembre de 2026; versión consolidada de Tlacuilo con precisiones de Tlamatini, pendiente revisión independiente de Tepoztli.",
         "language": "Español de México",
         "readingMinutes": "No calculado"
@@ -5149,7 +5193,7 @@
         "image",
         "readingMinutes"
       ],
-      "editorialNote": "Candidato editorial corregido tras dictamen independiente de Tepoztli PASS CON OBSERVACIONES (5–6 dic. 2026); ocho hallazgos incorporados. Mantiene Primera Plana vigente. Generación oficial y QA antes de merge."
+      "editorialNote": "Corrección arquitectónica del 5 de diciembre de 2026 posterior al PR #37, propuesta por Fernando y consolidada por Tlacuilo y Tlamatini; revisión independiente pendiente. Preserva la Primera Plana y la URL canónica."
     }
   ]
 }
