@@ -5494,6 +5494,159 @@
         "readingMinutes"
       ],
       "editorialNote": "Ensayo autorizado por Fernando Ramírez el 5 de diciembre de 2026; candidato de Tlacuilo con precisiones de Tlamatini, pendiente dictamen independiente de Tepoztli. Sin cambio de Primera Plana. Dictamen Tepoztli PASS CON OBSERVACIONES del 5 dic 2026 sobre c083b499; cotejo directo de archivos y líneas fijados por Tlamatini, correcciones H-01 a H-05, H-06 preservada."
+    },
+    {
+      "id": "inteligencia-artificial-soberana-openface-ecash",
+      "url": "/opinion/inteligencia-artificial-soberana-openface-ecash.html",
+      "sourcePath": "opinion/inteligencia-artificial-soberana-openface-ecash.html",
+      "title": "La inteligencia no necesita vivir en la blockchain: OpenFace, eCash y el derecho a preservar la IA",
+      "genre": "Opinión",
+      "originalGenreLabel": "Opinión",
+      "classificationStatus": "confirmed",
+      "section": "Infraestructura",
+      "topics": [
+        {
+          "label": "eCash",
+          "slug": "ecash",
+          "provenance": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+        },
+        {
+          "label": "Inteligencia artificial",
+          "slug": "inteligencia-artificial",
+          "provenance": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+        },
+        {
+          "label": "Bitcoin",
+          "slug": "bitcoin",
+          "provenance": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+        },
+        {
+          "label": "Descentralización",
+          "slug": "descentralizacion",
+          "provenance": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+        },
+        {
+          "label": "Infraestructura soberana",
+          "slug": "infraestructura-soberana",
+          "provenance": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+        },
+        {
+          "label": "Tonalli Memo",
+          "slug": "tonalli-memo",
+          "provenance": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+        }
+      ],
+      "author": {
+        "name": "eCash Magazine México",
+        "type": "Organization"
+      },
+      "publishedAt": "2026-12-13",
+      "updatedAt": "2026-12-13",
+      "summary": "La inscripción de un modelo en Bitcoin y la destilación de modelos de pesos abiertos reabren el debate sobre la memoria digital. Una arquitectura híbrida puede preservar los archivos fuera de cadena y anclar su integridad en eCash.",
+      "image": null,
+      "tags": [
+        "eCash",
+        "Inteligencia artificial",
+        "Bitcoin",
+        "Descentralización",
+        "Infraestructura soberana",
+        "Tonalli Memo"
+      ],
+      "readingMinutes": null,
+      "references": [
+        {
+          "url": "https://cryptobriefing.com/developer-inscribes-ai-model-bitcoin-blockchain/",
+          "label": "Crypto Briefing — noticia del 13 de diciembre; inscripción no confirmada independientemente",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+        },
+        {
+          "url": "https://x.com/tetsuoai",
+          "label": "tetsuo — declaraciones del desarrollador de Brok",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+        },
+        {
+          "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+          "label": "Hugging Face — ficha de la destilación comunitaria Qwen4",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+        },
+        {
+          "url": "https://openface.co/",
+          "label": "OpenFace — arquitectura de distribución",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+        },
+        {
+          "url": "https://www.bittorrent.org/beps/bep_0052.html",
+          "label": "BitTorrent BEP 52 — protocolo v2",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+        },
+        {
+          "url": "https://www.bittorrent.org/beps/bep_0019.html",
+          "label": "BitTorrent BEP 19 — WebSeeds",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+        },
+        {
+          "url": "https://github.com/Bitcoin-ABC/bitcoin-abc/blob/master/src/policy/policy.h",
+          "label": "Bitcoin ABC — política de relay OP_RETURN",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+        }
+      ],
+      "related": [
+        "/reportajes/tonalli-memo-mcp-agentes-ia-ecash.html",
+        "/opinion/tonalli-validator-network-soberania-llaves-infraestructura-ecash.html"
+      ],
+      "language": "es-MX",
+      "evidenceLimitations": [
+        {
+          "text": "La inscripción de Brok y la atribución de las trayectorias de destilación se reportan como declaraciones de terceros; sin reconstrucción ni evaluación independiente de la revista.",
+          "provenance": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+        },
+        {
+          "text": "El anclaje OpenFace–eCash es conceptual; el cálculo de bytes no es una especificación TM1 aprobada y no acredita disponibilidad permanente.",
+          "provenance": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+        }
+      ],
+      "metadataProvenance": {
+        "title": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado.",
+        "url": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado.",
+        "genre": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado.",
+        "section": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado.",
+        "topics": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado.",
+        "author": "Firma editorial institucional",
+        "publishedAt": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado.",
+        "updatedAt": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado.",
+        "summary": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado.",
+        "image": "Sin imagen específica autorizada",
+        "references": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado.",
+        "related": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado.",
+        "language": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado.",
+        "readingMinutes": "No calculado"
+      },
+      "pendingMetadata": [
+        "image",
+        "readingMinutes"
+      ],
+      "editorialNote": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
     }
   ]
 }
