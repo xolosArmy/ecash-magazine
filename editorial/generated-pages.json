@@ -312,6 +312,12 @@
     "indexable": true
   },
   {
+    "route": "/opinion/cashtab-petlacalli-firma-offline.html",
+    "path": "opinion/cashtab-petlacalli-firma-offline.html",
+    "article": true,
+    "indexable": true
+  },
+  {
     "route": "/",
     "path": "index.html",
     "article": false,
@@ -722,6 +728,12 @@
   {
     "route": "/temas/p2sh-en-ecash/",
     "path": "temas/p2sh-en-ecash/index.html",
+    "article": false,
+    "indexable": true
+  },
+  {
+    "route": "/temas/petlacalli/",
+    "path": "temas/petlacalli/index.html",
     "article": false,
     "indexable": true
   },
