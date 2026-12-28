@@ -5647,6 +5647,143 @@
         "readingMinutes"
       ],
       "editorialNote": "Columna de opinión encargada el 13 de diciembre de 2026; fuentes públicas consultadas y propuesta conceptual, sin despliegue acreditado."
+    },
+    {
+      "id": "cashtab-petlacalli-firma-offline",
+      "url": "/opinion/cashtab-petlacalli-firma-offline.html",
+      "sourcePath": "opinion/cashtab-petlacalli-firma-offline.html",
+      "title": "El ataque a Cashtab y la necesidad de firmar fuera de línea: Petlacalli",
+      "genre": "Opinión",
+      "originalGenreLabel": "Opinión",
+      "classificationStatus": "confirmed",
+      "section": "Seguridad",
+      "topics": [
+        {
+          "label": "eCash",
+          "slug": "ecash",
+          "provenance": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad."
+        },
+        {
+          "label": "Seguridad",
+          "slug": "seguridad",
+          "provenance": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad."
+        },
+        {
+          "label": "Autocustodia",
+          "slug": "autocustodia",
+          "provenance": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad."
+        },
+        {
+          "label": "Tonalli Wallet",
+          "slug": "tonalli-wallet",
+          "provenance": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad."
+        },
+        {
+          "label": "Infraestructura soberana",
+          "slug": "infraestructura-soberana",
+          "provenance": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad."
+        },
+        {
+          "label": "Petlacalli",
+          "slug": "petlacalli",
+          "provenance": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad."
+        }
+      ],
+      "author": {
+        "name": "eCash Magazine México",
+        "type": "Organization"
+      },
+      "publishedAt": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "summary": "El compromiso de la wallet web de Cashtab recuerda que la autocustodia también depende del software de acceso. Petlacalli plantea una separación entre interfaz conectada y firma física offline, todavía en preingeniería.",
+      "image": null,
+      "tags": [
+        "eCash",
+        "Seguridad",
+        "Autocustodia",
+        "Tonalli Wallet",
+        "Infraestructura soberana",
+        "Petlacalli"
+      ],
+      "readingMinutes": null,
+      "references": [
+        {
+          "url": "https://x.com/eCash/status/2137301617942872143",
+          "label": "eCash — aviso oficial inicial del 27 de diciembre sobre Cashtab Web",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad."
+        },
+        {
+          "url": "https://coinalerts.org/news/coins/xecx/",
+          "label": "CoinAlerts — reproducción del comunicado de eCash, 27 de diciembre",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad."
+        },
+        {
+          "url": "https://roadmap.xolosarmy.xyz/#petlacalli",
+          "label": "Roadmap público de xolosArmy Network — Petlacalli y Tonalli Commerce Relay, actualización del 23 de diciembre",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad."
+        },
+        {
+          "url": "https://github.com/xolosArmy/roadmap/blob/66acfc910a67a3f9597949212e466a8f2b341e56/web/index.html#L50-L62",
+          "label": "Fuente pública fijada de la nota de preingeniería de Petlacalli",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad."
+        },
+        {
+          "url": "https://e.cash/wallets",
+          "label": "eCash — catálogo de clases de wallets y firmantes físicos",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad."
+        }
+      ],
+      "related": [
+        "/opinion/tonalli-validator-network-soberania-llaves-infraestructura-ecash.html",
+        "/cronica/tonalli-wallet-genesis-firma-criptografica.html"
+      ],
+      "language": "es-MX",
+      "evidenceLimitations": [
+        {
+          "text": "El aviso inicial no identifica el vector inicial ni el alcance definitivo. La revista no ha realizado una auditoría forense.",
+          "provenance": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad."
+        },
+        {
+          "text": "Petlacalli está en preingeniería; no existe una acreditación de producción o venta. La arquitectura descrita es una propuesta de diseño.",
+          "provenance": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad."
+        }
+      ],
+      "metadataProvenance": {
+        "title": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad.",
+        "url": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad.",
+        "genre": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad.",
+        "section": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad.",
+        "topics": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad.",
+        "publishedAt": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad.",
+        "updatedAt": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad.",
+        "summary": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad.",
+        "references": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad.",
+        "related": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad.",
+        "language": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad.",
+        "author": "Firma editorial institucional",
+        "image": "Sin imagen específica autorizada",
+        "readingMinutes": "No calculado"
+      },
+      "pendingMetadata": [
+        "image",
+        "readingMinutes"
+      ],
+      "editorialNote": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad."
     }
   ]
 }
