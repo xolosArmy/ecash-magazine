@@ -5784,6 +5784,127 @@
         "readingMinutes"
       ],
       "editorialNote": "Columna de opinión encargada el 27 de diciembre de 2026; aviso público inicial de eCash y hoja de ruta pública de Petlacalli. No acredita despliegue ni disponibilidad."
+    },
+    {
+      "id": "cashtab-balance-preliminar-reembolsos-tonalli-wallet",
+      "url": "/noticia/cashtab-balance-preliminar-reembolsos-tonalli-wallet.html",
+      "sourcePath": "noticia/cashtab-balance-preliminar-reembolsos-tonalli-wallet.html",
+      "title": "Cashtab: reportan 220 direcciones afectadas y reembolsos en marcha tras el incidente de seguridad",
+      "genre": "Noticia",
+      "originalGenreLabel": "Noticia",
+      "classificationStatus": "confirmed",
+      "section": "Seguridad",
+      "topics": [
+        {
+          "label": "eCash",
+          "slug": "ecash",
+          "provenance": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción."
+        },
+        {
+          "label": "Seguridad",
+          "slug": "seguridad",
+          "provenance": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción."
+        },
+        {
+          "label": "Autocustodia",
+          "slug": "autocustodia",
+          "provenance": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción."
+        },
+        {
+          "label": "Tonalli Wallet",
+          "slug": "tonalli-wallet",
+          "provenance": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción."
+        },
+        {
+          "label": "Infraestructura soberana",
+          "slug": "infraestructura-soberana",
+          "provenance": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción."
+        },
+        {
+          "label": "Petlacalli",
+          "slug": "petlacalli",
+          "provenance": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción."
+        }
+      ],
+      "author": {
+        "name": "eCash Magazine México",
+        "type": "Organization"
+      },
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "summary": "Joey informa pérdidas aproximadas de 932 millones de XEC y 2,880 millones de XECX. Los reembolsos continúan; Tonalli Wallet desarrolla controles de integridad de distribución con pruebas de laboratorio.",
+      "image": null,
+      "tags": [
+        "eCash",
+        "Seguridad",
+        "Autocustodia",
+        "Tonalli Wallet",
+        "Infraestructura soberana",
+        "Petlacalli"
+      ],
+      "readingMinutes": null,
+      "references": [
+        {
+          "url": "https://x.com/eCash/status/2137301617942872143",
+          "label": "eCash — comunicado inicial del 27 de diciembre de 2026",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción."
+        },
+        {
+          "url": "https://coinalerts.org/news/articles/739666/",
+          "label": "CoinAlerts — reproducción del comunicado inicial",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción."
+        },
+        {
+          "url": "https://roadmap.xolosarmy.xyz/#petlacalli",
+          "label": "Roadmap público de xolosArmy Network — Petlacalli",
+          "kind": "reference",
+          "category": "technical",
+          "classificationStatus": "confirmed",
+          "provenance": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción."
+        }
+      ],
+      "related": [
+        "/opinion/cashtab-petlacalli-firma-offline.html",
+        "/cronica/tonalli-wallet-genesis-firma-criptografica.html"
+      ],
+      "language": "es-MX",
+      "evidenceLimitations": [
+        {
+          "text": "Las cifras de Joey son preliminares, conocidas mediante una declaración compartida el 30 de diciembre y pendientes de corroboración independiente; 220 direcciones no necesariamente equivalen a 220 personas.",
+          "provenance": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción."
+        },
+        {
+          "text": "TW-SEC-01 es experimental: objetivo de detección de menos de 120 segundos, no garantía operativa; Petlacalli se encuentra en preingeniería.",
+          "provenance": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción."
+        }
+      ],
+      "metadataProvenance": {
+        "title": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción.",
+        "url": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción.",
+        "genre": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción.",
+        "section": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción.",
+        "topics": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción.",
+        "publishedAt": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción.",
+        "updatedAt": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción.",
+        "summary": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción.",
+        "references": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción.",
+        "related": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción.",
+        "language": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción.",
+        "author": "Firma editorial institucional",
+        "image": "Sin imagen específica autorizada",
+        "readingMinutes": "No calculado"
+      },
+      "pendingMetadata": [
+        "image",
+        "readingMinutes"
+      ],
+      "editorialNote": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción."
     }
   ]
 }
