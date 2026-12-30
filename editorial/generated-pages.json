@@ -318,6 +318,12 @@
     "indexable": true
   },
   {
+    "route": "/noticia/cashtab-balance-preliminar-reembolsos-tonalli-wallet.html",
+    "path": "noticia/cashtab-balance-preliminar-reembolsos-tonalli-wallet.html",
+    "article": true,
+    "indexable": true
+  },
+  {
     "route": "/",
     "path": "index.html",
     "article": false,
