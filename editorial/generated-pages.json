@@ -1128,6 +1128,12 @@
     "indexable": true
   },
   {
+    "route": "/colaborar/",
+    "path": "colaborar/index.html",
+    "article": false,
+    "indexable": true
+  },
+  {
     "route": "/principios-editoriales/",
     "path": "principios-editoriales/index.html",
     "article": false,

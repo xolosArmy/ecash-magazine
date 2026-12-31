@@ -1,0 +1,69 @@
+name: Propuesta editorial
+description: Propón una historia o sugiere un tema para eCash Magazine México.
+title: "[Colaborar] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Este hilo será público y mostrará tu usuario de GitHub.** Escribe un título tentativo arriba. Comparte solo un resumen y fuentes públicas. Omite datos personales, fuentes reservadas, claves y frases semilla.
+        **Envía manuscritos inéditos e información confidencial únicamente por correo a ecashmexico@gmail.com.**
+        Consulta [cómo colaborar](https://magazine.ecash.mx/colaborar/). Puedes participar sin wallet, alias ni tokens.
+  - type: dropdown
+    id: formato
+    attributes:
+      label: Tipo de propuesta
+      description: Elige un género si quieres escribir el texto. También puedes sugerir un tema para la redacción o para la comunidad RMZ.
+      options:
+        - Sugerencia de tema
+        - Tema para consulta comunitaria RMZ
+        - Noticia
+        - Entrevista
+        - Crónica
+        - Reportaje
+        - Columna
+        - Opinión
+        - Reseña
+        - Análisis técnico
+    validations:
+      required: true
+  - type: textarea
+    id: enfoque
+    attributes:
+      label: Resumen
+      description: ¿Qué quieres contar, a quién le importa y qué relación tiene con eCash o México?
+      placeholder: Quiero investigar cómo resuelven los comerciantes los cambios de precio cuando cobran en XEC.
+    validations:
+      required: true
+  - type: textarea
+    id: fuentes
+    attributes:
+      label: Fuentes y método
+      description: Incluye referencias públicas, cómo comprobarías la información o qué te gustaría averiguar. Distingue los hechos de las hipótesis.
+    validations:
+      required: true
+  - type: input
+    id: firma
+    attributes:
+      label: Firma propuesta
+      description: Puedes usar tu nombre, un seudónimo o un alias .xec. El alias puede vincularte con una dirección pública.
+  - type: input
+    id: texto
+    attributes:
+      label: Enlace a un texto ya público
+      description: Solo si es tuyo y ya es público. Envía los borradores inéditos únicamente al correo editorial.
+  - type: textarea
+    id: intereses
+    attributes:
+      label: Relación con el tema
+      description: Indica si participas en el proyecto o si existe algún interés que deban conocer los lectores.
+  - type: checkboxes
+    id: privacidad
+    attributes:
+      label: Antes de enviar
+      options:
+        - label: Entiendo que mi propuesta y mi cuenta serán visibles públicamente. He excluido material privado y datos sensibles.
+          required: true
+  - type: markdown
+    attributes:
+      value: |
+        El Consejo Editorial dará seguimiento en este hilo. La propuesta no garantiza publicación ni autoriza aplicar CC0 al artículo. La autorización de la versión final y el registro opcional en Tonalli Memo se acuerdan por separado.
