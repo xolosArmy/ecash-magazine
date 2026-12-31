@@ -136,7 +136,7 @@ try {
   observe(page, 'after-responsive');
   for (const width of widths) {
     await page.setViewportSize({width,height:900});
-    for (const [label, route] of [['home','/'],['article',article],['archive','/blog/index.html']]) {
+    for (const [label, route] of [['home','/'],['article',article],['archive','/blog/index.html'],['colaborar','/colaborar/']]) {
       await open(page, origins.after, route);
       const result = await layout(page);
       check(`Responsive ${label} ${width}`, result.documentWidth <= width + 1, result);
@@ -148,11 +148,18 @@ try {
     const result = await layout(page);
     check(`Article overflow 390 ${entry.url}`, result.documentWidth <= 391, result);
   }
-  for (const [label,route] of [['archive','/blog/index.html'],['search','/buscar/'],['p2sh','/analisis/multifirma-tonalli-wallet-bovedas-p2sh-ecash.html'],['teyolia','/analisis/teyolia-direct-to-pool.html']]) {
+  for (const [label,route] of [['colaborar','/colaborar/'],['archive','/blog/index.html'],['search','/buscar/'],['p2sh','/analisis/multifirma-tonalli-wallet-bovedas-p2sh-ecash.html'],['teyolia','/analisis/teyolia-direct-to-pool.html']]) {
     await open(page, origins.after, route);
     await auditAxe(page, `after-${label}-390`, true);
   }
+  await open(page, origins.after, '/colaborar/');
+  await screenshot(page, 'after-colaborar-mobile.png');
+  await page.locator('.contribute summary').press('Enter');
+  check('Contribution example accessible by keyboard', await page.locator('.contribute details p').isVisible());
   await page.setViewportSize({width:1440,height:1000});
+  await open(page, origins.after, '/colaborar/');
+  await screenshot(page, 'after-colaborar-desktop.png');
+  await auditAxe(page, 'after-colaborar-1440', true);
   await open(page, origins.after, '/');
   await auditAxe(page, 'after-home-1440', true);
   await open(page, origins.after, article);
@@ -221,6 +228,15 @@ try {
   await staticPage.goto(origins.after + '/blog/index.html');
   check('Without JavaScript all catalogue articles remain available', await staticPage.locator('#search-results [data-article-url]:visible').count() === catalog.articles.length);
   check('Without JavaScript mobile navigation remains available', await staticPage.locator('.site-nav').isVisible());
+  await open(staticPage, origins.after, '/');
+  await staticPage.locator('#site-nav a[href="/colaborar/"]').click();
+  const channels = await staticPage.locator('main a').evaluateAll(links => links.map(a => a.href));
+  const address = await staticPage.locator('.pitch-address code').innerText();
+  check('Contribution channels work without JavaScript and prefill only the verified recipient',
+    address === 'ecash:qq7qn90ev23ecastqmn8as00u8mcp4tzsspvt5dtlk' &&
+    channels.includes('https://app.tonalli.cash/send-xec?to=' + encodeURIComponent(address)) &&
+    channels.includes('https://github.com/xolosArmy/ecash-magazine/issues/new?template=colaborar.yml') &&
+    channels.some(link => link.startsWith('mailto:ecashmexico@gmail.com?')));
   await nojs.close();
 
   for (const record of diagnostics.filter(d => d.page.startsWith('after-') && !d.expectedFailure)) {
