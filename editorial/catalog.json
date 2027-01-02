@@ -5905,6 +5905,109 @@
         "readingMinutes"
       ],
       "editorialNote": "Noticia encargada y aprobada el 30 de diciembre de 2026; declaración preliminar de Joey en eCash Official, comunicado público inicial de eCash y balance de ingeniería de xolosArmy Network. Cifras atribuidas y controles en laboratorio, pendientes de comprobación independiente en producción."
+    },
+    {
+      "id": "ecash-magazine-mexico-abre-sus-paginas-a-la-comunidad",
+      "url": "/editorial/ecash-magazine-mexico-abre-sus-paginas-a-la-comunidad.html",
+      "sourcePath": "editorial/ecash-magazine-mexico-abre-sus-paginas-a-la-comunidad.html",
+      "title": "eCash Magazine México abre sus páginas a la comunidad",
+      "genre": "Editorial",
+      "originalGenreLabel": "Editorial",
+      "classificationStatus": "confirmed",
+      "section": "La revista",
+      "topics": [
+        {
+          "label": "eCash",
+          "slug": "ecash",
+          "provenance": "Convocatoria editorial de eCash Magazine México para el inicio de 2027."
+        },
+        {
+          "label": "México",
+          "slug": "mexico",
+          "provenance": "Convocatoria editorial de eCash Magazine México para el inicio de 2027."
+        },
+        {
+          "label": "Periodismo",
+          "slug": "periodismo",
+          "provenance": "Convocatoria editorial de eCash Magazine México para el inicio de 2027."
+        }
+      ],
+      "author": {
+        "name": "eCash Magazine México",
+        "type": "Organization"
+      },
+      "publishedAt": "2027-01-01",
+      "updatedAt": null,
+      "summary": "Abrimos una convocatoria permanente para documentar cómo se usa el efectivo electrónico en México y el mundo. Cualquier persona puede proponer una historia, sin tener tokens RMZ ni una wallet.",
+      "image": null,
+      "tags": [
+        "eCash",
+        "México",
+        "Periodismo"
+      ],
+      "readingMinutes": null,
+      "references": [
+        {
+          "url": "/colaborar/",
+          "label": "Cómo colaborar con eCash Magazine México",
+          "kind": "reference",
+          "category": "primary",
+          "classificationStatus": "confirmed",
+          "provenance": "Política de recepción de propuestas y autorización de la versión final."
+        },
+        {
+          "url": "/principios-editoriales/",
+          "label": "Principios editoriales de la revista",
+          "kind": "reference",
+          "category": "primary",
+          "classificationStatus": "confirmed",
+          "provenance": "Criterios de publicación y distinción de géneros."
+        },
+        {
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.es",
+          "label": "Creative Commons · CC0 1.0 Universal",
+          "kind": "reference",
+          "category": "primary",
+          "classificationStatus": "confirmed",
+          "provenance": "Resumen de Creative Commons en español."
+        },
+        {
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf",
+          "label": "Ley Federal del Derecho de Autor · artículos 18 a 21 (PDF)",
+          "kind": "document",
+          "category": "primary",
+          "classificationStatus": "confirmed",
+          "provenance": "Cámara de Diputados de México, capítulo sobre derechos morales."
+        }
+      ],
+      "related": [
+        "/analisis/gobernanza-rmz-ecash-mexico.html",
+        "/cronica/tonalli-wallet-genesis-firma-criptografica.html",
+        "/reportajes/tonalli-memo-mainnet-capa-social-ecash.html"
+      ],
+      "language": "es-MX",
+      "evidenceLimitations": [],
+      "metadataProvenance": {
+        "title": "Título del editorial inaugural de 2027.",
+        "url": "Ruta prevista en la ficha del editorial inaugural.",
+        "genre": "Posición institucional sobre la apertura de la revista a colaboraciones.",
+        "section": "Política editorial y participación en la revista.",
+        "topics": "Temas expresos de la convocatoria.",
+        "author": "Firma institucional de eCash Magazine México.",
+        "publishedAt": "Edición del 1 de enero de 2027, sin hora de publicación confirmada.",
+        "updatedAt": "Primera edición.",
+        "summary": "Síntesis de la convocatoria y sus requisitos de participación.",
+        "image": "Sin imagen específica para este editorial.",
+        "readingMinutes": "No calculado.",
+        "references": "Políticas de la revista, Creative Commons y Cámara de Diputados.",
+        "related": "Cobertura previa de gobernanza, firma de mensajes y Tonalli Memo.",
+        "language": "Español de México."
+      },
+      "pendingMetadata": [
+        "image",
+        "readingMinutes"
+      ],
+      "editorialNote": "Editorial inaugural de 2027. La compra y la devolución planteadas en la apertura son un ejemplo hipotético."
     }
   ]
 }
