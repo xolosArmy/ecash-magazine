@@ -324,6 +324,12 @@
     "indexable": true
   },
   {
+    "route": "/editorial/ecash-magazine-mexico-abre-sus-paginas-a-la-comunidad.html",
+    "path": "editorial/ecash-magazine-mexico-abre-sus-paginas-a-la-comunidad.html",
+    "article": true,
+    "indexable": true
+  },
+  {
     "route": "/",
     "path": "index.html",
     "article": false,
@@ -734,6 +740,12 @@
   {
     "route": "/temas/p2sh-en-ecash/",
     "path": "temas/p2sh-en-ecash/index.html",
+    "article": false,
+    "indexable": true
+  },
+  {
+    "route": "/temas/periodismo/",
+    "path": "temas/periodismo/index.html",
     "article": false,
     "indexable": true
   },
